@@ -1,0 +1,17 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# WP uploads
+wp-content/uploads/
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Composer / Node
+vendor/
+node_modules/
